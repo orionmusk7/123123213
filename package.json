@@ -1,0 +1,43 @@
+
+{
+  "name": "secure-vault-pro",
+  "version": "1.0.0",
+  "main": "main.js",
+  "description": "AES Encrypted Offline Password Manager",
+  "scripts": {
+    "start": "electron .",
+    "dist": "electron-builder --win"
+  },
+  "build": {
+    "appId": "com.vaultpro.app",
+    "productName": "VaultPro",
+    "copyright": "Copyright © 2024",
+    "win": {
+      "target": [
+        "portable"
+      ],
+      "publish": [
+        "github"
+      ]
+    },
+    "directories": {
+      "output": "dist"
+    },
+    "files": [
+      "main.js",
+      "preload.js",
+      "index.html",
+      "index.tsx",
+      "App.tsx",
+      "types.ts",
+      "components/*",
+      "utils/*",
+      "metadata.json"
+    ],
+    "asar": true
+  },
+  "devDependencies": {
+    "electron": "^31.0.0",
+    "electron-builder": "^24.13.3"
+  }
+}

@@ -1,0 +1,5 @@
+{
+  "name": "Copy of SecureVault Pro",
+  "description": "A lightweight, secure, and offline-first password manager with AES encryption and TOTP 2FA support.",
+  "requestFramePermissions": []
+}
